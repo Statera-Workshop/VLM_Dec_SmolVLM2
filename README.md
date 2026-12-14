@@ -1,4 +1,4 @@
-# VLM_Decoder_SmolVLM2
+# VLM_Dec_SmolVLM2
 
 **SmolVLM2 256M / 500M fine-tuned on synthetic VQA - tensor test and convergence (PAI-SG VLM/VLA Wave 1)**
 
